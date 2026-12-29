@@ -1,5 +1,5 @@
 ---
-title: "A critique Palworld"
+title: "A critique of Palworld"
 date: "2026-12-29"
 excerpt: ""
 category: "Gaming"
