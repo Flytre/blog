@@ -30,16 +30,22 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 
 - Names felt very uninspired (ie, Nitewyrm, Nitewyrm Lux, Nitewyrm Aqua, Lamball, Pupperai)
 - Combat 
-  - Combat felt flat. Early/mid game, Pals felt much stronger than me. The winning strategy is to hit the target once and let your pal cheese it. This feels fine in areas you're overlevelled for, but it shouldn't happen if I'm the same level as my enemies.
+  - Combat felt flat on the user's end. Early/mid game, Pals felt much stronger than me. The winning strategy is to hit the target once and let your pal cheese it. This feels fine in areas you're overlevelled for, but it shouldn't happen if I'm the same level as my enemies.
+    - I think the enemies/bosses themselves felt engaging.
   - In particular, I think early game pal damage is far high and player damage is far low, and in midgame the same effect but to a lesser degree
-  - I found it impossible to fight on a Pal. Firstly, being self-stunned by animation most of the time feels terrible. Secondly, my DPS is way lower since I have way fewer time windows to shoot (only between pal moves). Thirdly, you take way more damage since all Pal abilities are AOE and you're sitting right on your mount so you both get hit.
+  - I found it impossible to fight on a Pal. 
+    - Being self-stunned by Pal move animations most of the time feels terrible. 
+    - My DPS is way lower since I have way fewer time windows to shoot since I have to hit Pal moves as well. 
+    - You take way more damage since all Pal abilities are AOE so both you and your Pal get hit by everything.
 - Exploration vs Tech
   - Exploration is vastly more rewarding than tech. You get so much more XP from exploring than automating
-  - Tech felt very slow, hard to automate, and gated, whereas exploration felt very unrestricted.
+  - Tech felt very slow, hard to automate, and gated, whereas exploration felt very unrestricted and like you'd get free SOTA pals and lots of levels.
   - You can cheese the entire tech tree by just exploring and then automating end game ingredients. Because unlike thermal expansion you don't use Tier X to produce Tier X+1 directly, you can just skip through tech. This is exacerbated by the quarries, which auto unlock at level thresholds. And if you priortize combat/exploration these thresholds are trivial to hit.
-  - In general, investments felt bad (ie high work suitability pals, breeding early, guns.) because they got powercrept too fast.
-  - I started to get tier fatigue around palsteel, but then getting slammed with hexolite, coralum, and solarite after back to back felt like a bit much. 
-- Tech Side
+  - I think there are too many tiers:
+    - In general, investments felt bad (ie high work suitability pals, breeding early, guns.) because they got powercrept too fast.
+    - I started to get tier fatigue around palsteel, but then getting slammed with hexolite, coralum, and solarite after back to back felt like a bit much.
+    - Ditto for sphere tiers which I always felt behind on even though I was playing the tech game, so I should theoretically have the advantage on guns and gear.
+    - The rarity system for guns really punishes you for investing into good guns via tech instead of exploring.
   - I think we need more cheap automation/QOL tools across early/mid game. Building a base felt like a full time job, aka I never was done so I had time to explore. Things were never automated enough that I had time for say, an hour long expedition without having to worry about a meltdown until level 60.
 - Information
   - I think this game errs on the side of needing a wiki a bit too much. Information about breeding and how to progress in certain ways (ie arbitrary items I need to craft with, like nightstar sand) in the midgame felt like I needed a wiki to understand. I wish there was an item wiki (for any item you've discovered) and a breeding calculator in game.
