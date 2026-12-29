@@ -40,7 +40,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 - Exploration vs Tech
   - Exploration is vastly more rewarding than tech. You get so much more XP from exploring than automating
   - Tech felt very slow, hard to automate, and gated, whereas exploration felt very unrestricted and like you'd get free SOTA pals and lots of levels.
-  - You can cheese the entire tech tree by just exploring and then automating end game ingredients. Because unlike thermal expansion you don't use Tier X to produce Tier X+1 directly, you can just skip through tech. This is exacerbated by the quarries, which auto unlock at level thresholds. And if you priortize combat/exploration these thresholds are trivial to hit.
+  - You can cheese the tech tree by exploring. Because unlike thermal expansion you don't use Tier X to produce Tier X+1 directly, you can just skip through tech. This is exacerbated by the quarries, which auto unlock at level thresholds. 
   - I think there are too many tiers:
     - In general, investments felt bad (ie high work suitability pals, breeding early, guns.) because they got powercrept too fast.
     - I started to get tier fatigue around palsteel, but then getting slammed with hexolite, coralum, and solarite after back to back felt like a bit much.
