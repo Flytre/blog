@@ -23,7 +23,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 - I felt like I had a lot of agency/freedom/creativity
 - There was always a ton of new goals to go for
 - The devs clearly thought about QoL for exploration and it felt very fun and fair and rewarding
-- I liked the Pal models. They seemed well put out.
+- I liked the Pal models. They seemed well thought out.
 - The map felt alive8. There was always a reason to explore.
 
 ## What I didn't like
