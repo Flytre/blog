@@ -28,9 +28,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 
 ## What I didn't like
 
-- Pals
-  - Names felt very uninspired (e.g. Vanwyrm, Vanwyrm Cryst, Lamball, Pupperai)
-  - Some pal abilities felt a bit too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. Based on my perceived rarity/lore I expected these guys to be of similar strength.
+- Some pal abilities felt a bit too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. Based on my perceived rarity/lore I expected these guys to be of similar strength.
 - Combat 
   - Combat felt flat on the user's end. Early/mid game, Pals felt much stronger than me. The winning strategy is to hit the target once and let your pal cheese it. This feels fine in areas you're overlevelled for, but it shouldn't happen if I'm the same level as my enemies.
     - I do think the enemies/bosses themselves felt engaging.
