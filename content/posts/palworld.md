@@ -19,7 +19,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 ## What I liked (aka the core of the game)
 - Core gameplay loop was very engaging
 - Building my base and trying to get my Pals to do what I wanted was a great challenge
-- Good RPG curv,e where I felt like I was consistently getting stronger and rewarded for my effort
+- Good RPG curve, where I felt like I was consistently getting stronger and rewarded for my effort
 - I felt like I had a lot of agency/freedom/creativity
 - There was always a ton of new goals to go for
 - The devs clearly thought about QoL for exploration and it felt very fun and fair and rewarding
@@ -30,7 +30,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 
 - Pals
   - Names felt very uninspired (e.g. Vanwyrm, Vanwyrm Cryst, Lamball, Pupperai)
-  - Some pal abilities felt a bit too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. My prior is that these pals are of similar tier in terms of hypothetical strength.
+  - Some pal abilities felt a bit too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. Based on my perceived rarity/lore I expected these guys to be of similar strength.
 - Combat 
   - Combat felt flat on the user's end. Early/mid game, Pals felt much stronger than me. The winning strategy is to hit the target once and let your pal cheese it. This feels fine in areas you're overlevelled for, but it shouldn't happen if I'm the same level as my enemies.
     - I do think the enemies/bosses themselves felt engaging.
@@ -46,9 +46,9 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
   - I think there are too many tiers:
     - In general, investments felt bad (e.g. high work suitability pals, breeding early, guns) because they got powercrept too fast.
     - I started to get tier fatigue around Plasteel, but then getting slammed with Hexolite, Coralum, and Soralite back to back felt bad.
-    - Ditto for sphere tiers, which I always felt behind on even though focused primarily on tech.
+    - Ditto for sphere tiers, which I always felt behind on even though I focused on tech.
     - The schematic system punishes you for investing into good gear via tech instead of exploring.
-  - Tech definitely needs more polishing, overall running a base felt slightly too manual to the point I couldn't catch a break.
+  - Tech definitely needs more polishing. Overall, running a base felt slightly too manual to the point I couldn't catch a break.
 - Information
   - I think this game errs on the side of needing a wiki a bit too much. Information about breeding and how to progress in certain ways (e.g. arbitrary items I need to craft with, like nightstar sand) in the midgame felt like I needed a wiki to understand. I wish there was an item wiki (for any item you've discovered) and a breeding calculator in game.
 - I think giving the game a stronger story (e.g. like in Cyberpunk) would really elevate the experience.
