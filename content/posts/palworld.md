@@ -48,7 +48,7 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
     - The schematic system punishes you for investing into good gear via tech instead of exploring.
   - Tech definitely needs more polishing. Overall, running a base felt slightly too manual to the point I couldn't catch a break.
 - Information
-  - I think this game errs on the side of needing a wiki a bit too much. Information about breeding and how to progress in certain ways (e.g. arbitrary items I need to craft with, like nightstar sand) in the midgame felt like I needed a wiki to understand. I wish there was an item wiki (for any item you've discovered) and a breeding calculator in game.
+  - I think this game errs on the side of needing a wiki a bit too much. I had no idea how to get a lot of the random items I needed to progress and a wiki would've helped. Ditto for breeding FAQs.
 - I think giving the game a stronger story (e.g. like in Cyberpunk) would really elevate the experience.
 
 ## Conclusion
