@@ -28,27 +28,24 @@ Keep in mind that I am approaching this game from the lens of a Minecraft Therma
 
 ## What I didn't like
 
-- Some pal abilities felt a bit too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. Based on my perceived rarity/lore I expected these guys to be of similar strength.
+- Some pal abilities felt way too strong compared to others. E.g. Silvegis 5x your shield and 1/2 your shield regen time, whereas Astegon gives you extra ore. Based on my perceived rarity/lore I expected these guys to be of similar strength.
 - Combat 
-  - Combat felt flat on the user's end. Early/mid game, Pals felt much stronger than me. The winning strategy is to hit the target once and let your pal cheese it. This feels fine in areas you're overlevelled for, but it shouldn't happen if I'm the same level as my enemies.
-    - I do think the enemies/bosses themselves felt engaging.
-  - In particular, I think pal damage is high and player damage is low.
+  - Early/mid game, Pals felt much stronger than me. The winning strategy for me was to hit the target once and let my pal do the rest while I hid. 
   - I found it impossible to fight on a Pal. 
     - Being self-stunned by Pal move animations most of the time feels terrible. 
     - My DPS is way lower since I have way fewer time windows to shoot since I have to hit Pal moves as well. 
     - You take way more damage since all Pal abilities are AOE so both you and your Pal get hit by everything.
 - Exploration vs Tech
-  - Exploration is vastly more rewarding than tech. You get so much more XP from exploring than automating
-  - Tech felt very slow, hard to automate, and gated, whereas exploration felt very unrestricted and like you'd get free SOTA pals and lots of levels.
+  - Exploration is vastly more rewarding than tech. You get so much more XP from exploring than automating.
+  - Tech felt hard to automate and gated, whereas exploration felt very unrestricted and like you'd get free SOTA pals and lots of levels.
   - You can cheese the tech tree by just exploring and it's more efficient than doing tech. Unlike Thermal Expansion you don't use Tier X to produce Tier X+1 directly, so you can just skip through tiers. This is exacerbated by the quarries, which auto unlock at level thresholds. 
-  - I think there are too many tiers:
-    - In general, investments felt bad (e.g. high work suitability pals, breeding early, guns) because they got powercrept too fast.
+  - I think there are too many tiers. Some thoughts:
+    - In general, investments felt bad (e.g. high work suitability pals, breeding early, guns) because they got powercrept fast.
     - I started to get tier fatigue around Plasteel, but then getting slammed with Hexolite, Coralum, and Soralite back to back felt bad.
-    - Ditto for sphere tiers, which I always felt behind on even though I focused on tech.
+    - I always felt behind on sphere tiers even though I focused on tech.
     - The schematic system punishes you for investing into good gear via tech instead of exploring.
-  - Tech definitely needs more polishing. Overall, running a base felt slightly too manual to the point I couldn't catch a break.
-- Information
-  - I think this game errs on the side of needing a wiki a bit too much. I had no idea how to get a lot of the random items I needed to progress and a wiki would've helped. Ditto for breeding FAQs.
+  - Running a base felt too manual to the point I couldn't catch a break to go explore for an hour until Lv 60+.
+- I had no idea how to get a lot of the random items I needed to progress and a wiki would've helped. Ditto for breeding FAQs.
 - I think giving the game a stronger story (e.g. like in Cyberpunk) would really elevate the experience.
 
 ## Conclusion
