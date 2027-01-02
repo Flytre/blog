@@ -9,6 +9,8 @@ tags: ["gaming", "projects"]
 See the previously published article for the review.
 
 I made a Palworld breeding calculator that figures out the patch to the fewest egg cycles (in EV) needed to hatch a Pal with your design characteristics. 
+                                    
+Try the tool out at https://palworld.flytre.com
 
 Example: 
 I want a pal that... 
