@@ -11,4 +11,6 @@ Today I hosted IRL Manhunt with my buddies. We all downloaded a 3rd party app th
 
 I made this cool website to track RSVPs. I didn't finish in time. Leaving this here so people can still check it out.
 
-https://evt.flytre.com/hunt
+The coolest side effect is that I do now own an NYC number that is authorized by carriers to use for text notifications like Resy, Partiful, etc. use.
+
+[fl7.me/hunt](https://fl7.me/hunt)
